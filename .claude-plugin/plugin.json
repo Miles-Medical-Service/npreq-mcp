@@ -1,7 +1,7 @@
 {
   "name": "npreq",
   "displayName": "NPReq",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Read-only NP/APRN state requirement data (licensure, CE rules, renewal, prescribing) for 56 US jurisdictions, with official sources, through your own NPReq API key.",
   "author": {
     "name": "Miles Medical Service",

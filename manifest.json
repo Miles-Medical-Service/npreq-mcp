@@ -2,7 +2,7 @@
   "manifest_version": "0.4",
   "name": "npreq",
   "display_name": "NPReq",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Read-only NP/APRN state requirement data for 56 US jurisdictions, with official sources, through your own NPReq API key.",
   "long_description": "NPReq answers questions about nurse practitioner (NP/APRN) state requirements: licensure, practice authority, continuing education hours and topics, renewal and prescribing, for 56 US jurisdictions, each value with the official board source it came from. Every tool is one read-only GET on the NPReq API. Your API key is kept in your system's credential store and is sent only to POST /v1/token on the API you choose. Not for clinical or licensing decisions; verify each value against its cited source.",
   "author": {
