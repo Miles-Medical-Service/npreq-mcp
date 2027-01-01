@@ -34,7 +34,7 @@ import urllib.parse
 import urllib.request
 from typing import Any, Callable, Optional
 
-VERSION = '0.1.0'
+VERSION = '0.1.1'
 SERVER_INFO = {'name': 'npreq-mcp', 'version': VERSION}
 DEFAULT_BASE = 'https://api.npreq.com'
 # The only origins the key is ever sent to: production and staging. Any other value is refused at start-up, so a

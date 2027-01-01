@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "npreq-mcp"
-version = "0.1.0"
+version = "0.1.1"
 description = "A local MCP server for the NPReq API: read-only NP/APRN state requirement data with official sources, through your own API key."
 readme = "README.md"
 requires-python = ">=3.10"
